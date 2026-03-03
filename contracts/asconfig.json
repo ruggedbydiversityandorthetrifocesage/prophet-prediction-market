@@ -1,0 +1,35 @@
+{
+    "targets": {
+        "prophet-token": {
+            "outFile": "build/PROPHETToken.wasm",
+            "textFile": "build/PROPHETToken.wat",
+            "use": ["abort=assembly/prophet-token-index/abort"]
+        },
+        "prophet-market": {
+            "outFile": "build/ProphetMarket.wasm",
+            "textFile": "build/ProphetMarket.wat",
+            "use": ["abort=assembly/prophet-market-index/abort"]
+        }
+    },
+    "options": {
+        "transform": "@btc-vision/opnet-transform",
+        "sourceMap": false,
+        "optimizeLevel": 3,
+        "shrinkLevel": 1,
+        "converge": true,
+        "noAssert": false,
+        "enable": [
+            "sign-extension",
+            "mutable-globals",
+            "nontrapping-f2i",
+            "bulk-memory",
+            "simd",
+            "reference-types",
+            "multi-value"
+        ],
+        "runtime": "stub",
+        "memoryBase": 0,
+        "initialMemory": 1,
+        "exportStart": "start"
+    }
+}

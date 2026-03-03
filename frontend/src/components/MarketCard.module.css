@@ -1,0 +1,112 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.1s;
+}
+.card:hover {
+  border-color: var(--border-bright);
+  transform: translateY(-1px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.typeTag {
+  font-size: 12px;
+  color: var(--text-dim);
+  background: var(--bg-input);
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+
+.status {
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 5px;
+  padding: 2px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.open { background: var(--green-bg); color: var(--green); }
+.yes { background: var(--green-bg); color: var(--green); }
+.no { background: var(--red-bg); color: var(--red); }
+.expired { background: var(--yellow-bg); color: var(--yellow); }
+
+.target {
+  margin-bottom: 14px;
+}
+.targetLabel {
+  display: block;
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-bottom: 2px;
+}
+.targetValue {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.stat {}
+.statLabel {
+  display: block;
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-bottom: 2px;
+}
+.statValue {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text);
+}
+
+.footer {}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.barLabel {
+  font-size: 10px;
+  color: var(--text-faint);
+  width: 24px;
+}
+.barTrack {
+  flex: 1;
+  height: 4px;
+  background: var(--bg-input);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.barFill {
+  height: 100%;
+  background: var(--green);
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.barAmounts {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-faint);
+  font-family: var(--mono);
+}
+.yesAmt { color: var(--green); }
+.noAmt { color: var(--red); }

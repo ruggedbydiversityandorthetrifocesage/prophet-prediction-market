@@ -1,0 +1,28 @@
+{
+    "name": "prophet-contracts",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "build:token": "asc assembly/prophet-token-index.ts --target prophet-token --measure --uncheckedBehavior never",
+        "build:market": "asc assembly/prophet-market-index.ts --target prophet-market --measure --uncheckedBehavior never",
+        "build": "npm run build:token && npm run build:market",
+        "clean": "rm -rf build/*"
+    },
+    "dependencies": {
+        "@btc-vision/as-bignum": "^0.1.2",
+        "@btc-vision/btc-runtime": "1.11.0-rc.7"
+    },
+    "devDependencies": {
+        "@assemblyscript/loader": "^0.28.9",
+        "@btc-vision/assemblyscript": "^0.29.2",
+        "@btc-vision/opnet-transform": "^1.2.0",
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.0.2"
+    },
+    "overrides": {
+        "@noble/hashes": "2.0.1",
+        "bip39": {
+            "@noble/hashes": "1.8.0"
+        }
+    }
+}

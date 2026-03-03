@@ -1,0 +1,23 @@
+{
+  "name": "prophet-settler",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/settler.ts",
+    "dev": "bun --watch run src/settler.ts"
+  },
+  "dependencies": {
+    "@btc-vision/bitcoin": "^7.0.0-rc.6",
+    "@btc-vision/transaction": "^1.8.0-rc.10",
+    "opnet": "^1.0.0-rc.15"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.5"
+  },
+  "overrides": {
+    "@noble/hashes": "2.0.1",
+    "bip39": {
+      "@noble/hashes": "1.8.0"
+    }
+  }
+}

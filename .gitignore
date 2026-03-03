@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.wasm
+*.wat
+.env
+bun.lock
+bun.lockb
+*.log
+.DS_Store

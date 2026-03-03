@@ -1,0 +1,338 @@
+.page {}
+
+.loading, .error {
+  padding: 48px;
+  text-align: center;
+  color: var(--text-dim);
+}
+.error { color: var(--red); }
+
+.back {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 13px;
+  margin-bottom: 20px;
+  display: block;
+}
+.back:hover { color: var(--text); }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 700px) {
+  .layout { grid-template-columns: 1fr 340px; }
+}
+
+/* Info panel */
+.info {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.typeTag {
+  background: var(--bg-input);
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.statusBadge {
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 5px;
+  padding: 2px 8px;
+  text-transform: uppercase;
+}
+.s0 { background: var(--green-bg); color: var(--green); }
+.s1 { background: var(--green-bg); color: var(--green); }
+.s2 { background: var(--red-bg); color: var(--red); }
+.s3 { background: var(--yellow-bg); color: var(--yellow); }
+
+.marketId {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-bottom: 16px;
+}
+
+.targetBox {
+  background: var(--bg-input);
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+.targetLabel {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-bottom: 4px;
+}
+.targetValue {
+  font-family: var(--mono);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.statBox {
+  background: var(--bg-input);
+  border-radius: 8px;
+  padding: 10px;
+}
+.statLabel {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-bottom: 3px;
+}
+.statVal {
+  font-family: var(--mono);
+  font-size: 13px;
+}
+.yes { color: var(--green); }
+.no { color: var(--red); }
+
+.poolBar {
+  height: 6px;
+  background: var(--red-bg);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.yesBar {
+  height: 100%;
+  background: var(--green);
+  border-radius: 3px;
+}
+
+.notice {
+  background: var(--blue-bg);
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--blue);
+  margin-top: 12px;
+}
+
+.resolveBox {
+  background: var(--bg-input);
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 14px;
+}
+.resolveTitle {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.resolveNote {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+}
+.resolveBtn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.resolveBtn:disabled { opacity: 0.5; }
+.resolveBtn:not(:disabled):hover { background: var(--accent-hover); }
+
+.txid {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.expireBtn {
+  margin-top: 10px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  color: var(--text-dim);
+  width: 100%;
+}
+.expireBtn:not(:disabled):hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+
+/* Bet panel */
+.betPanel {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  align-self: flex-start;
+  position: sticky;
+  top: 80px;
+}
+
+.panelTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.connectPrompt {
+  text-align: center;
+  padding: 24px 0;
+}
+.connectPrompt p {
+  color: var(--text-dim);
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.connectBtn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.closedNotice {
+  color: var(--text-dim);
+  padding: 24px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+.sideToggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.sideBtn {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dim);
+  transition: all 0.15s;
+}
+.yesActive {
+  background: var(--green-bg);
+  border-color: var(--green);
+  color: var(--green);
+}
+.noActive {
+  background: var(--red-bg);
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.field { margin-bottom: 14px; }
+.fieldLabel {
+  display: block;
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+}
+.inputRow {
+  display: flex;
+  align-items: center;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.input {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 10px 12px;
+  color: var(--text);
+  outline: none;
+}
+.input:focus { border-color: var(--accent); }
+.unit {
+  padding: 10px 12px;
+  color: var(--text-faint);
+  font-size: 12px;
+  border-left: 1px solid var(--border);
+}
+
+.potentialPayout {
+  font-size: 13px;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+}
+.potentialPayout strong {
+  color: var(--green);
+}
+
+.betNote {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.betBtn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  transition: background 0.15s;
+}
+.betBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+.betBtnYes { background: var(--green); }
+.betBtnYes:not(:disabled):hover { background: #16a34a; }
+.betBtnNo { background: var(--red); }
+.betBtnNo:not(:disabled):hover { background: #dc2626; }
+
+.successMsg {
+  margin-top: 12px;
+  background: var(--green-bg);
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--green);
+}
+.pendingNote {
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+.errorMsg {
+  margin-top: 12px;
+  background: var(--red-bg);
+  border: 1px solid var(--red);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--red);
+}
